@@ -2,6 +2,14 @@
 
 This file records every version of `livewire-dropzone`.
 
+## v3.0.4 - 2026-12-04
+
+### What's Changed
+
+* chore(deps): bump laravel/framework from 13.40.0 to 13.45.0 by @dependabot[bot] in https://github.com/dasundev/livewire-dropzone/pull/104
+
+**Full Changelog**: https://github.com/dasundev/livewire-dropzone/compare/v3.0.3...v3.0.4
+
 ## v3.0.3 - 2026-11-06
 
 ### What's Changed
